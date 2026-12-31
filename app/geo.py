@@ -24,9 +24,9 @@ class GeoFetcher:
         self.files_dir = files_dir
         self.files_dir.mkdir(parents=True, exist_ok=True)
 
-    @http_retry()
+    @http_retry(attempts=8)
     def _http_get(self, url: str, timeout: int = 120) -> bytes:
-        with httpx.Client(follow_redirects=True, timeout=timeout) as client:
+        with httpx.Client(follow_redirects=True, timeout=httpx.Timeout(timeout, connect=10)) as client:
             r = client.get(url)
             r.raise_for_status()
             return r.content
