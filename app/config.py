@@ -16,7 +16,7 @@ if TZ:
 
 CRON_SCHEDULE = os.getenv("CRON_SCHEDULE", "0 */12 * * *")
 
-GEO_REPO = os.getenv("GEO_REPO", "Loyalsoldier/v2ray-rules-dat")
+GEO_REPO = os.getenv("GEO_REPO", "grandvan709/geo-smart-routing")
 GEOIP_REPO = os.getenv("GEOIP_REPO") or GEO_REPO
 GEOSITE_REPO = os.getenv("GEOSITE_REPO") or GEO_REPO
 GEOIP_MIN_SIZE = int(os.getenv("GEOIP_MIN_SIZE", "100000"))

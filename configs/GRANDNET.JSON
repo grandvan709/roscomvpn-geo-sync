@@ -1,7 +1,7 @@
 {
   "Name": "GrandNet Routing",
-  "GlobalProxy": "true",
-  "RouteOrder": "block-direct-proxy",
+  "GlobalProxy": "false",
+  "RouteOrder": "block-proxy-direct",
   "DomainStrategy": "IPIfNonMatch",
   "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
   "RemoteDNSIP": "1.1.1.1",
@@ -17,31 +17,49 @@
   },
   "FakeDNS": false,
   "BlockSites": [
-    "geosite:category-ads"
+    "geosite:category-ads-all",
+    "geosite:win-spy"
   ],
   "DirectIp": [
     "geoip:ru",
-    "geoip:private"
+    "geoip:private",
+    "geoip:steam"
   ],
   "DirectSites": [
-    "domain:ru",
-    "domain:рф",
-    "domain:su",
-    "geosite:category-ru",
-    "domain:yandex.net",
-    "domain:vk.com",
-    "domain:ok.ru"
+    "geosite:ru",
+    "geosite:whitelist",
+    "geosite:steam",
+    "geosite:epicgames",
+    "geosite:riot",
+    "geosite:blizzard",
+    "geosite:escapefromtarkov",
+    "geosite:faceit",
+    "geosite:ea",
+    "geosite:ubisoft",
+    "geosite:gog",
+    "geosite:twitch",
+    "geosite:torrent"
+  ],
+  "ProxyIp": [
+    "geoip:rkn-blocked",
+    "geoip:geoblock",
+    "geoip:google",
+    "geoip:telegram",
+    "geoip:cloudflare",
+    "geoip:meta",
+    "geoip:twitter"
   ],
   "ProxySites": [
-    "domain:google.com",
-    "domain:googleapis.com",
-    "domain:gstatic.com",
-    "domain:youtube.com",
-    "domain:googlevideo.com",
-    "domain:telegram.org",
-    "domain:t.me",
-    "domain:x.com",
-    "domain:twitter.com"
+    "geosite:rkn-blocked",
+    "geosite:geoblock",
+    "geosite:youtube",
+    "geosite:telegram",
+    "geosite:google",
+    "geosite:cloudflare",
+    "geosite:meta",
+    "geosite:twitter",
+    "geosite:github",
+    "geosite:twitch-ads"
   ],
   "useChunkFiles": true
 }

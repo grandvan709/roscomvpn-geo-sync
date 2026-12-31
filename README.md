@@ -1,6 +1,6 @@
 <h1 align=center>Авто-зеркало <code>geoip.dat</code> / <code>geosite.dat</code> + авто-обновление routing-deeplinks в <code>Remnawave</code></h1>
 
-> **Собственное зеркало** geo-файлов от [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) для VPN-инфры на Xray-ядре (INCY, Happ) и **автоматическое обновление** routing-deeplinks в Remnawave-панели через API. Профиль маршрутизации — **свой**, в `configs/GRANDNET.JSON`.
+> **Собственное зеркало** geo-файлов из [grandvan709/geo-smart-routing](https://github.com/grandvan709/geo-smart-routing) (**Geo Smart Routing** — свои `geoip.dat`/`geosite.dat` с политикой RU → direct, РКН/геоблоки → proxy, игры → direct, default = direct) для VPN-инфры на Xray-ядре (INCY, Happ) и **автоматическое обновление** routing-deeplinks в Remnawave-панели через API. Профиль маршрутизации — **свой**, в `configs/GRANDNET.JSON`.
 
 <p align=center>Данный репозиторий был создан и поддерживается в связи с тем, что <b>Роскомнадзор</b> начал блокировать GitHub и его CDN. VPN-клиенты на Xray-ядре (INCY, Happ) используют geo-файлы для split-tunneling — без них маршрутизация ломается. Этот сервис позволяет раздавать geo-файлы с собственного домена и автоматически обновлять routing-deeplinks в Remnawave-панели.</p>
 
@@ -74,7 +74,7 @@ sudo chmod 600 /opt/geo-mirror/ssh-key
   </tr>
   <tr>
     <td><code>GEO_REPO</code></td>
-    <td><code>Loyalsoldier/v2ray-rules-dat</code></td>
+    <td><code>grandvan709/geo-smart-routing</code></td>
     <td>GitHub-репозиторий с релизами <code>geoip.dat</code> и <code>geosite.dat</code></td>
   </tr>
   <tr>
@@ -261,7 +261,7 @@ cd /opt/geo-mirror && sudo docker compose down && sudo docker compose up -d
 
 ```
 2026-11-14 04:39:32,904 [INFO] === geo-sync run start ===
-2026-11-14 04:39:33,565 [INFO] HTTP Request: GET https://api.github.com/repos/Loyalsoldier/v2ray-rules-dat/releases/latest "HTTP/1.1 200 OK"
+2026-11-14 04:39:33,565 [INFO] HTTP Request: GET https://api.github.com/repos/grandvan709/geo-smart-routing/releases/latest "HTTP/1.1 200 OK"
 2026-11-14 04:39:34,422 [INFO] HTTP Request: GET .../releases/download/202611132203/geoip.dat "HTTP/1.1 200 OK"
 2026-11-14 04:39:36,679 [INFO] [geoip.dat] sha256 OK
 2026-11-14 04:39:39,679 [INFO] INCY Routing: ://routing/onadd/eyJOYW1lIjoiR3JhbmROZXQgUm91dGluZyIsIkdsb2JhbFByb3h5Ijoi...
