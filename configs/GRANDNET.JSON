@@ -16,50 +16,10 @@
     "dns.google": "8.8.8.8"
   },
   "FakeDNS": false,
-  "BlockSites": [
-    "geosite:category-ads-all",
-    "geosite:win-spy"
-  ],
-  "DirectIp": [
-    "geoip:ru",
-    "geoip:private",
-    "geoip:steam"
-  ],
-  "DirectSites": [
-    "geosite:ru",
-    "geosite:whitelist",
-    "geosite:steam",
-    "geosite:epicgames",
-    "geosite:riot",
-    "geosite:blizzard",
-    "geosite:escapefromtarkov",
-    "geosite:faceit",
-    "geosite:ea",
-    "geosite:ubisoft",
-    "geosite:gog",
-    "geosite:twitch",
-    "geosite:torrent"
-  ],
-  "ProxyIp": [
-    "geoip:rkn-blocked",
-    "geoip:geoblock",
-    "geoip:google",
-    "geoip:telegram",
-    "geoip:cloudflare",
-    "geoip:meta",
-    "geoip:twitter"
-  ],
-  "ProxySites": [
-    "geosite:rkn-blocked",
-    "geosite:geoblock",
-    "geosite:youtube",
-    "geosite:telegram",
-    "geosite:google",
-    "geosite:cloudflare",
-    "geosite:meta",
-    "geosite:twitter",
-    "geosite:github",
-    "geosite:twitch-ads"
-  ],
+  "BlockSites": [],
+  "DirectIp": [],
+  "DirectSites": [],
+  "ProxyIp": [],
+  "ProxySites": [],
   "useChunkFiles": true
 }
